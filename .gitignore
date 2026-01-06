@@ -1,0 +1,25 @@
+﻿# Java
+target/
+build/
+.gradle/
+out/
+
+# Node
+node_modules/
+dist/
+coverage/
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Logs / env
+*.log
+.env
+.DS_Store
+Thumbs.db
+
+# Jenkins / tooling
+**/workspace/
+**/.jenkins/
